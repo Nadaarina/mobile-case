@@ -1,11 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Wajib ditambahkan agar aplikasi Android bisa mengakses Internet -->
-    <uses-permission android:name="android.permission.INTERNET" />
-
     <application
-        android:label="mobile_case"
+        android:label="tugas_pertama"
         android:name="${applicationName}"
-        android:usesCleartextTraffic="true"
         android:icon="@mipmap/ic_launcher">
         <activity
             android:name=".MainActivity"

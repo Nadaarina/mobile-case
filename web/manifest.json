@@ -1,6 +1,6 @@
 {
-    "name": "mobile_case",
-    "short_name": "mobile_case",
+    "name": "tugas_pertama",
+    "short_name": "tugas_pertama",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
